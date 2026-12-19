@@ -1,5 +1,5 @@
-name = "firebird"
+name = "shuringan"
 compatibility_date = "2025-05-30"
 
-[site]
-bucket = "./dist"
+[assets]
+directory = "./dist"
