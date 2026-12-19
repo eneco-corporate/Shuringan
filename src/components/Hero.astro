@@ -1,154 +1,140 @@
 <section class="hero" id="hero">
-    <div class="hero-inner">
+  <div class="hero-inner">
     <p class="hero-company hidden md:block">株式会社 シューリンガン</p>
-    <h1 class="hero-title text-center md:text-left">心を動かす仕組みを作り、<br>次の世代へ手渡す。</h1>
-      <p class="hero-lead">
-        映像・舞台・音楽の企画制作から、知的財産（IP）の管理・ライセンスまで。<br>
-        心に届くコンテンツを、つくる側から支えます。
-      </p>
-      <ul class="hero-tags">
-        <li>映像コンテンツ企画・制作</li>
-        <li>イベント・舞台の企画・演出</li>
-        <li>音楽プロデュース・コンサート制作</li>
-        <li>IP管理・ライセンスビジネス</li>
-      </ul>
-      <div class="hero-actions">
-        <a href="#business" class="btn btn-primary">事業内容を見る</a>
-        <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
-      </div>
+    <h1 class="hero-title text-left text-2xl md:text-4xl">
+      心を動かす仕組みを作り、<br class="md:hidden" />次の世代へ手渡す。
+    </h1>
+    <p class="hero-lead">
+      映像・舞台・音楽の企画制作から、知的財産（IP）の管理・ライセンスまで。<br class="hidden md:inline" />
+      心に届くコンテンツを、つくる側から支えます。
+    </p>
+    <ul class="hero-tags">
+      <li>映像コンテンツ企画・制作</li>
+      <li>イベント・舞台の企画・演出</li>
+      <li>音楽プロデュース・コンサート制作</li>
+      <li>IP管理・ライセンスビジネス</li>
+    </ul>
+    <div class="hero-actions">
+      <a href="#business" class="btn btn-primary">事業内容を見る</a>
+      <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
     </div>
-  </section>
-  
-  <style>
-    * {
-      margin: 0;
-      padding: 12px 0;
-      box-sizing: border-box;
-    }
-  
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Segoe UI', sans-serif;
-      color: #222;
-      background: #ffffff;
-    }
-  
+  </div>
+</section>
+
+<style>
+  /* Astroの <style> はデフォルトで scoped になるため、グローバル指定が必要な場合は :global() を使う */
+  .hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 150px 24px 80px;
+    background: #ffffff;
+    box-sizing: border-box;
+  }
+
+  .hero-inner {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+
+  .hero-company {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #8a3b2e;
+  }
+
+  .hero-title {
+    margin: 16px 0 0;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+    color: #1d1d1f;
+  }
+
+  .hero-lead {
+    margin: 24px 0 0;
+    max-width: 38em;
+    font-size: clamp(1rem, 2.2vw, 1.1rem);
+    line-height: 1.9;
+    color: #4a4a4a;
+  }
+
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hero-tags li {
+    padding: 6px 14px;
+    border: 1px solid #c9c4bd;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: #4a4a4a;
+    background: #fff;
+    box-sizing: border-box;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 40px 0 0;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid #8a3b2e;
+    transition: background-color 0.2s, color 0.2s;
+    box-sizing: border-box;
+  }
+
+  .btn-primary {
+    background: #8a3b2e;
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: #6f2e23;
+    border-color: #6f2e23;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: #8a3b2e;
+  }
+
+  .btn-secondary:hover {
+    background: #8a3b2e;
+    color: #fff;
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid #d9a79d;
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 768px) {
     .hero {
-      min-height: 80vh;
-      display: flex;
-      align-items: center;
-      padding: 80px 24px;
-      background: #ffffff;
-    }
-  
-    .hero-inner {
-      width: 100%;
-      max-width: 960px;
-      margin: 0 auto;
-    }
-  
-    .hero-company {
-      font-size: 1rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      color: #8a3b2e;
-    }
-  
-    .hero-title {
-      margin-top: 16px;
-      font-size: clamp(1.9rem, 5.5vw, 3.25rem);
-      font-weight: 700;
-      line-height: 1.4;
-      letter-spacing: 0.04em;
-      color: #1d1d1f;
-    }
-  
-    .hero-lead {
-      margin-top: 24px;
-      max-width: 38em;
-      font-size: clamp(1rem, 2.2vw, 1.1rem);
-      line-height: 1.9;
-      color: #4a4a4a;
-    }
-  
-    .hero-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 28px;
-      list-style: none;
-    }
-  
-    .hero-tags li {
-      padding: 6px 14px;
-      border: 1px solid #c9c4bd;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      color: #4a4a4a;
-      background: #fff;
-    }
-  
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-top: 40px;
-    }
-  
-    .btn {
-      display: inline-block;
-      padding: 14px 32px;
-      border-radius: 4px;
-      font-size: 1rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 2px solid #8a3b2e;
-      transition: background-color 0.2s, color 0.2s;
-    }
-  
-    .btn-primary {
-      background: #8a3b2e;
-      color: #fff;
-    }
-  
-    .btn-primary:hover {
-      background: #6f2e23;
-      border-color: #6f2e23;
-    }
-  
-    .btn-secondary {
-      background: transparent;
-      color: #8a3b2e;
-    }
-  
-    .btn-secondary:hover {
-      background: #8a3b2e;
-      color: #fff;
-    }
-  
-    .btn:focus-visible {
-      outline: 3px solid #d9a79d;
-      outline-offset: 2px;
-    }
-  
-    @media (max-width: 768px) {
-      .hero {
-        min-height: 70vh;
-        padding: 56px 20px;
-      }
-      .hero-title br {
-        display: none;
-      }
-      .btn {
-        width: 100%;
-        text-align: center;
-      }
+      min-height: 70vh;
+      padding: 96px 20px 56px;
     }
 
-    .hero {
-  min-height: 80vh;
-  display: flex;
-  align-items: center;
-  padding: 120px 24px 80px; /* 上を 80px → 160px */
-  background: #ffffff;
-}
-  </style>
+    .btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+</style>
