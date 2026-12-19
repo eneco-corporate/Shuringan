@@ -5,7 +5,7 @@ import react from "@astrojs/react";
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://brid-ge.co.jp',
+  site: 'https://shuringan.co.jp',
   integrations: [tailwind(), react()],
   prefetch: {
     prefetchAll: true

@@ -4,7 +4,6 @@ import Image from '../components/Image.astro';
 import Layout from '../layouts/Layout.astro';
 import SectionTitle from '../components/SectionTitle.astro';
 import Hero from '../components/Hero.astro';
-import HeaderLogo from '../assets/img/bridge.png';
 ---
 
 <Layout title="株式会社シューリンガン">
@@ -14,10 +13,6 @@ import HeaderLogo from '../assets/img/bridge.png';
   </div>
 
   <div id="page-root" class="opacity-0 transition-opacity duration-500">
-
-    <!-- 重要な画像のプリロード -->
-    <link rel="preload" as="image" href={HeaderLogo.src} />
-
     <!-- =================== HERO =================== -->
     <section class="hero" id="hero">
       <Hero />
