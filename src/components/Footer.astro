@@ -1,6 +1,5 @@
 ---
 import Image from './Image.astro';
-import FooterLogo from '../assets/img/bridge-logo.png';
 import { navItems } from '../data/nav';
 ---
 
@@ -8,22 +7,11 @@ import { navItems } from '../data/nav';
   <div class="max-w-7xl mx-auto">
     <div class="flex flex-col lg:flex-row lg:justify-between lg:items-start gap-10">
       <!-- ロゴと社名 -->
-      <a href="/" class="shrink-0">
-        <div class="flex items-center mb-2">
-          <Image
-            src={FooterLogo}
-            alt="Bridge"
-            class="h-16 w-auto mr-3"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-      </a>
-      <!-- ナビゲーション（ヘッダーと同じ項目） -->
+     <!-- ナビゲーション（ヘッダーと同じ項目） -->
     </div>
 
     <nav aria-label="フッターナビゲーション" class="mt-10">
-      <ul class="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-3 font-serif text-base md:text-lg text-secondary-accent">
+      <ul class="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-3 font-serif text-base md:text-lg text-primary">
         {navItems.map((item) => (
           <li>
             <a href={item.href} class="footer-nav-link">
@@ -36,7 +24,7 @@ import { navItems } from '../data/nav';
 
     <!-- フッタークレジット -->
     <div class="mt-10 text-xs text-center text-gray-900">
-      ©　株式会社Bridge All Rights Reserved.
+      ©　株式会社シューリンガン All Rights Reserved.
     </div>
   </div>
 </footer>
@@ -62,12 +50,12 @@ import { navItems } from '../data/nav';
     bottom: 0;
     height: 2px;
     width: 0;
-    background-color: #0076c1;
+    background-color: #8a3b2e;
     transition: width 0.3s ease;
   }
 
   .footer-nav-link:hover {
-    color: #0076c1;
+    color: #8a3b2e;
   }
 
   .footer-nav-link:hover::after {

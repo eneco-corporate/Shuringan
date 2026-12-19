@@ -23,10 +23,10 @@ export default {
           back: "#ffffff",
         },
         secondary: {
-          DEFAULT: "#C79D4F",
-          accent: "#C79D4F",
-          screen: "#155aa8",
-          gray: "#D2D7DA",
+          DEFAULT: "#001722",
+          accent: "#001722",
+          screen: "#001722",
+          gray: "#001722",
         },
       },
       lineHeight: {

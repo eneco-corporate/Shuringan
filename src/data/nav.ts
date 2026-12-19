@@ -7,9 +7,6 @@ export interface NavItem {
 export const navItems: NavItem[] = [
   { href: '/', text: 'ホーム' },
   { href: '/#company', text: '会社概要' },
-  { href: '/providers', text: 'ご契約者様へ' },
-  { href: '/members', text: '社員紹介' },
-  { href: '/solicitation', text: '勧誘方針' },
-  { href: '/privacy', text: 'プライバシーポリシー' },
+  { href: '/members', text: '代表者紹介' },
   { href: '/contact', text: 'お問い合わせ' },
 ];

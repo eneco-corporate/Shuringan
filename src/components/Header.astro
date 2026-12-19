@@ -1,6 +1,5 @@
 ---
 import Image from './Image.astro';
-import HeaderLogo from '../assets/img/bridge-logo.png';
 import { navItems } from '../data/nav';
 
 const { title } = Astro.props;
@@ -17,8 +16,8 @@ const { title } = Astro.props;
     <nav id="header-nav" class="header-navigation fixed top-0 left-0 z-[9999] w-full px-8 md:py-10 flex items-center justify-between transition-all duration-300 h-10 md:h-10">
       <!-- 左側：テキスト＋ロゴ -->
       <div class="flex items-center gap-2">
-        <a href="/" class="flex items-center gap-2">
-          <Image src={HeaderLogo} alt="Bridge" class="h-8 w-auto md:h-16" />
+        <a href="/" class="text-primary">
+         株式会社シューリンガン
         </a>
       </div>
       
@@ -211,11 +210,11 @@ const { title } = Astro.props;
         bottom: 0;
         height: 2px;
         width: 0;
-        background-color: #0076c1;
+        background-color: #8a3b2e;
         transition: width 0.3s ease;
       }
       .nav-link:hover {
-        color: #0076c1;
+        color: #8a3b2e;
       }
       .nav-link:hover::after {
         width: 100%;

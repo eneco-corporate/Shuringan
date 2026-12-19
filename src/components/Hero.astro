@@ -1,261 +1,154 @@
-<section class="hero px-2" id="hero">
-  <div class="hero-content">
-      <h1 class="hero-text" data-text="圧倒的な安心をあなたに">圧倒的な安心をあなたに</h1>
-      <p class="subtitle" data-text="Through investment and consumption,\nmake Japan the leading global nation.">Through investment and consumption,<br>make Japan the leading global nation.</p>
-      <p class="japanese-subtitle" data-text="お客様の将来設計に伴走する、保険のパートナーBridge">お客様の人生に寄り添い、“安心”と“信頼”を共に築くこと。そして、保険という枠を超え、人と人とのつながりから新しい価値を創造していくこと。 私たちは、これからも誠実に、情熱をもって、信頼でつながる未来を創り続けます。</p>
-  </div>
-</section>
-
-
-<style>
-  * {
+<section class="hero" id="hero">
+    <div class="hero-inner">
+    <p class="hero-company hidden md:block">株式会社 シューリンガン</p>
+    <h1 class="hero-title text-center md:text-left">心を動かす仕組みを作り、<br>次の世代へ手渡す。</h1>
+      <p class="hero-lead">
+        映像・舞台・音楽の企画制作から、知的財産（IP）の管理・ライセンスまで。<br>
+        心に届くコンテンツを、つくる側から支えます。
+      </p>
+      <ul class="hero-tags">
+        <li>映像コンテンツ企画・制作</li>
+        <li>イベント・舞台の企画・演出</li>
+        <li>音楽プロデュース・コンサート制作</li>
+        <li>IP管理・ライセンスビジネス</li>
+      </ul>
+      <div class="hero-actions">
+        <a href="#business" class="btn btn-primary">事業内容を見る</a>
+        <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
+      </div>
+    </div>
+  </section>
+  
+  <style>
+    * {
       margin: 0;
-      padding: 0;
+      padding: 12px 0;
       box-sizing: border-box;
-  }
-
-  body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      overflow-x: hidden;
-      background: #000;
-  }
-
-  .hero {
-      position: relative;
-      width: 100%;
-      height: 100vh;
+    }
+  
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Segoe UI', sans-serif;
+      color: #222;
+      background: #ffffff;
+    }
+  
+    .hero {
+      min-height: 80vh;
       display: flex;
       align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      background: #000;
-  }
-
-  /* 背景のワイプレイヤー */
-  .hero::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
+      padding: 80px 24px;
+      background: #ffffff;
+    }
+  
+    .hero-inner {
       width: 100%;
-      height: 100%;
-      background: #fff;
-      transform: translateX(-100%);
-      animation: wipeBackground 2.5s cubic-bezier(0.25, 0.1, 0.25, 1) 2s forwards;
-      z-index: 0;
-  }
-
-  .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      padding: 0 20px;
-  }
-
-  .hero-text {
-      font-size: clamp(2.5rem, 8vw, 5rem);
-      font-weight: 300;
-      letter-spacing: 0.05em;
-      line-height: 1.3;
-      color: #fff;
-      opacity: 0;
-      transform: scale(0.8);
-      animation: fadeInText 2s ease-out 0.5s forwards;
-      mix-blend-mode: difference;
-      position: relative;
-  }
-
-  /* 文字色変化のための追加レイヤー */
-  .hero-text::after {
-      content: attr(data-text);
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      color: #000;
-      opacity: 0;
-      animation: changeTextColor 2.5s ease-in-out 2s forwards;
-      mix-blend-mode: normal;
-  }
-
-  @keyframes fadeInText {
-      to {
-          opacity: 1;
-          transform: scale(1);
-      }
-  }
-
-  @keyframes wipeBackground {
-      to {
-          transform: translateX(0);
-      }
-  }
-
-  @keyframes changeTextColor {
-      to {
-          opacity: 1;
-      }
-  }
-
-
-  /* 追加のビジュアル要素 */
-  .subtitle {
-      margin-top: 30px;
-      font-size: clamp(1rem, 3vw, 1.5rem);
-      font-weight: 400;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+  
+    .hero-company {
+      font-size: 1rem;
+      font-weight: 600;
       letter-spacing: 0.1em;
-      color: #fff;
-      opacity: 0;
-      transform: translateY(20px);
-      animation: fadeInSubtitle 2.5s ease-out 4.5s forwards;
-      mix-blend-mode: difference;
-      white-space: nowrap;
-  }
-
-  /* Mobile: allow text wrapping and adjust font sizes */
-  @media (max-width: 768px) {
-      .hero-content {
-          padding: 0 10px;
-      }
-      
-      .hero-text {
-          font-size: clamp(1.8rem, 6vw, 3rem);
-      }
-      
-      .subtitle {
-          white-space: normal;
-          font-size: clamp(0.8rem, 2.5vw, 1.2rem);
-          max-width: 100%;
-          padding: 0 5px;
-      }
-  }
-
-  .subtitle::after {
-      content: attr(data-text);
-      position: absolute;
-      margin-top: 30px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: #155aa8;
-      opacity: 0;
-      animation: changeSubtitleColor 2.5s ease-in-out 2s forwards;
-      mix-blend-mode: normal;
-      white-space: pre-line;
-      text-align: center;
+      color: #8a3b2e;
+    }
+  
+    .hero-title {
+      margin-top: 16px;
+      font-size: clamp(1.9rem, 5.5vw, 3.25rem);
+      font-weight: 700;
       line-height: 1.4;
-      width: max-content;
-      max-width: 100%;
-  }
-
-  /* Japanese subtitle styles */
-  .japanese-subtitle {
-      margin-top: 80px;
-      font-size: clamp(0.9rem, 2.5vw, 1.3rem);
-      font-weight: 400;
-      letter-spacing: 0.05em;
-      color: #155aa8;
-      opacity: 0;
-      animation: fadeInJapaneseSubtitle 2.5s ease-out 7s forwards;
-      mix-blend-mode: normal;
-      text-align: center;
-      line-height: 1.8;
-      width: 100%;
-      max-width: 90%;
-      margin-left: auto;
-      margin-right: auto;
-  }
- 
-  @keyframes fadeInJapaneseSubtitle {
-      to {
-          opacity: 1;
+      letter-spacing: 0.04em;
+      color: #1d1d1f;
+    }
+  
+    .hero-lead {
+      margin-top: 24px;
+      max-width: 38em;
+      font-size: clamp(1rem, 2.2vw, 1.1rem);
+      line-height: 1.9;
+      color: #4a4a4a;
+    }
+  
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      list-style: none;
+    }
+  
+    .hero-tags li {
+      padding: 6px 14px;
+      border: 1px solid #c9c4bd;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      color: #4a4a4a;
+      background: #fff;
+    }
+  
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 40px;
+    }
+  
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid #8a3b2e;
+      transition: background-color 0.2s, color 0.2s;
+    }
+  
+    .btn-primary {
+      background: #8a3b2e;
+      color: #fff;
+    }
+  
+    .btn-primary:hover {
+      background: #6f2e23;
+      border-color: #6f2e23;
+    }
+  
+    .btn-secondary {
+      background: transparent;
+      color: #8a3b2e;
+    }
+  
+    .btn-secondary:hover {
+      background: #8a3b2e;
+      color: #fff;
+    }
+  
+    .btn:focus-visible {
+      outline: 3px solid #d9a79d;
+      outline-offset: 2px;
+    }
+  
+    @media (max-width: 768px) {
+      .hero {
+        min-height: 70vh;
+        padding: 56px 20px;
       }
-  }
-
-
-  /* Mobile: allow text wrapping for pseudo-element */
-  @media (max-width: 768px) {
-      .japanese-subtitle {
-          font-size: 12px;
-          max-width: 95%;
-          padding: 0 15px;
-          line-height: 1.6;
+      .hero-title br {
+        display: none;
       }
-      
-      .mobile-break::before {
-          content: "\A";
-          white-space: pre;
+      .btn {
+        width: 100%;
+        text-align: center;
       }
-      
-      .subtitle::after {
-          left: 50%;
-          transform: translateX(-50%);
-          width: max-content;
-          max-width: calc(100% - 20px);
-          white-space: pre-line;
-          font-size: clamp(0.8rem, 2.5vw, 1.2rem);
-          padding: 0 10px;
-      }
-  }
+    }
 
-  @keyframes fadeInSubtitle {
-      to {
-          opacity: 1;
-          transform: translateY(0);
-      }
-  }
-
-  @keyframes changeSubtitleColor {
-      from {
-          opacity: 0;
-      }
-      50% {
-          opacity: 0;
-      }
-      to {
-          opacity: 1;
-      }
-  }
-
-  /* Moving blue gradient at the bottom of hero */
-  @keyframes moveGradient {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 120% 50%; }
-      100% { background-position: 0% 50%; }
-  }
-
-  .gradient-blob {
-      position: absolute;
-      left: 0;
-      bottom: -8vh; /* keep glow low to avoid covering subtitle */
-      width: 100%;
-      height: 28vh; /* cap height so subtitle (white) remains readable */
-      z-index: 1; /* below content (which is z-index:2) */
-      pointer-events: none;
-      background:
-        radial-gradient(circle at 25% 40%, rgba(0, 122, 255, 0.55), transparent 65%),
-        radial-gradient(circle at 70% 55%, rgba(0, 191, 255, 0.45), transparent 70%),
-        radial-gradient(circle at 50% 80%, rgba(255, 255, 255, 0.25), transparent 65%);
-      background-size: 250% 250%;
-      animation: moveGradient 6s ease-in-out infinite alternate; /* faster and bolder */
-      filter: blur(50px);
-      /* soften top edge to avoid visible line */
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.4) 8%, rgba(0,0,0,1) 25%, rgba(0,0,0,1) 100%);
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.4) 8%, rgba(0,0,0,1) 25%, rgba(0,0,0,1) 100%);
-  }
-
-  @media (max-width: 768px) {
-      .gradient-blob {
-          height: 34vh;
-          bottom: -6vh;
-          filter: blur(45px);
-      }
-  }
-</style>
-
-<script>
-  // 初回ロード時の遅延（オプション）
-  window.addEventListener('load', () => {
-      document.body.style.opacity = '1';
-  });
-</script>
+    .hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 24px 80px; /* 上を 80px → 160px */
+  background: #ffffff;
+}
+  </style>
