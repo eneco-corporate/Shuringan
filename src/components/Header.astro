@@ -123,7 +123,6 @@ const { title } = Astro.props;
               menu.classList.remove('hidden');
               setTimeout(() => {
                 menu.classList.remove('-translate-y-full');
-                header.style.backgroundColor = 'rgba(255,255,255,0.95)';
               }, 10);
               hamburgerIcon.classList.add('hidden');
               closeIcon.classList.remove('hidden');
@@ -131,7 +130,6 @@ const { title } = Astro.props;
               menu.classList.add('-translate-y-full');
               setTimeout(() => {
                 menu.classList.add('hidden');
-                header.style.backgroundColor = 'transparent';
                 document.querySelectorAll('.submenu').forEach(submenu => {
                   submenu.classList.add('hidden');
                 });
@@ -176,8 +174,12 @@ const { title } = Astro.props;
       }
 
       .header-navigation {
+      height: var(--header-height);
+      background: #e8f4fd; /* 淡いブルー */
+    }
+
+      .header-navigation {
         height: var(--header-height);
-        background: transparent;
       }
 
       /* モバイルメニューの表示を確実にする */

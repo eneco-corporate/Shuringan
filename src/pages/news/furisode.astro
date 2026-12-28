@@ -1,0 +1,65 @@
+---
+// src/pages/news/furisode.astro
+import Layout from '../../layouts/Layout.astro';
+import Layout from '../../layouts/Layout.astro';
+import furisode1 from '../../assets/img/furisode1.jpg';
+import furisode2 from '../../assets/img/furisode2.jpg';
+import furisode3 from '../../assets/img/furisode3.jpg';
+import furisode4 from '../../assets/img/furisode4.jpg';
+
+const email = 'kimo206sw@me.com';
+// Unsplash の画像（赤い着物の女性、五重塔、浅草寺、浅草寺と桜）
+const slides = [furisode1.src, furisode2.src, furisode3.src, furisode4.src];
+
+---
+
+<Layout title="映画『振袖さん』製作決定 | 株式会社シューリンガン">
+  <main class="furisode min-h-screen pt-20 pb-24 md:pt-28 font-tsukushi">
+    <div class="hero" role="img" aria-label="映画『振袖さん』のイメージ写真">
+      {slides.map((src, i) => (
+        <div class="slide" style={`background-image: url('${src}'); animation-delay: ${i * 5 - 1}s`} />
+      ))}
+    </div>
+
+    <article>
+      <h1>映画『振袖さん』製作決定</h1>
+      <p class="credit">2027年<br />総合プロデュース　喜本孝<br />製作　株式会社シューリンガン</p>
+      <p class="log">「家族の介護」と「自分の夢」は両立できるのか？<br>絶望の淵にいた少女が、浅草振袖×SNSで自らの未来を切り開く、令和のシンデレラストーリー</p>
+
+      <h2>あらすじ</h2>
+      <p>父親の死を境に、要介護の祖母と鬱の母を1人で背負う「ヤングケアラー」となった沙奈。ダンサーの夢を諦め、自分の人生を消しかけていた彼女が出会ったのは、華やかな伝統の世界「浅草振袖」だった。</p>
+<p>「家族の介護と両立する」――そう誓って飛び込んだ世界は甘くはなかった。厳しい芸事、心ない偏見。それでも、仲間や人力車夫・将吾の支えで、沙奈は再び踊る喜びを取り戻していく。</p>
+<p>しかし、夢が輝き出した瞬間、現実が牙をむく。仕事に追われ、ついに倒れてしまう母親。「やっぱり、私に夢を見る資格なんてないんだ――」</p>
+<p>家族のためにすべてを諦め、最後の舞台に立つ沙奈。その魂の踊りは、縛り合っていた家族の心を動かすことができるのか？葛藤の果てに、自らのステップで未来を切り開く、魂の再起ストーリー。</p>
+
+      <h2>お問い合わせ</h2>
+      <p><a href={`mailto:${email}`}>{email}</a></p>
+
+      <p class="back"><a href="/news">お知らせ一覧へ戻る</a></p>
+    </article>
+  </main>
+</Layout>
+
+<style>
+  .furisode { --red: #b7282e; background: #fff; color: #2b1a1a; line-height: 2.1; }
+  .hero { position: relative; overflow: hidden; height: clamp(260px, 65vh, 640px); background: var(--red); }
+  .slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: fade 20s linear infinite; }
+  @keyframes fade {
+    0% { opacity: 0; transform: scale(1.1)}
+    5%, 25% { opacity: 1; }
+    30%, 100% { opacity: 0; transform: scale(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .slide { animation: none; }
+    .slide:first-child { opacity: 1; }
+  }
+  .photo-credit { text-align: right; font-size: 0.7rem; padding: 0.25rem 0.75rem; margin: 0; }
+  article { max-width: 720px; margin: auto; padding: 3rem 1.5rem 0; }
+  h1 { color: var(--red); font-size: clamp(1.6rem, 6vw, 2.25rem); line-height: 1.6; }
+  .credit { margin-top: 1rem; }
+  .log { margin: 2.5rem 0; padding: 1.5rem 0; border-block: 1px solid var(--red); font-size: 1.15rem; }
+  h2 { color: var(--red); font-size: 1.25rem; margin: 3rem 0 1rem; }
+  p { margin-bottom: 1rem; }
+  a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+  .back { margin-top: 3rem; color: var(--red); }
+</style>
