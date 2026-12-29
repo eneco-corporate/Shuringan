@@ -4,6 +4,7 @@ import Image from '../components/Image.astro';
 import Layout from '../layouts/Layout.astro';
 import SectionTitle from '../components/SectionTitle.astro';
 import Hero from '../components/Hero.astro';
+import NewsSection from '../components/NewsSection.astro';
 ---
 
 <Layout title="株式会社シューリンガン">
@@ -16,6 +17,13 @@ import Hero from '../components/Hero.astro';
     <!-- =================== HERO =================== -->
     <section class="hero" id="hero">
       <Hero />
+    </section>
+
+    <!-- =================== NEWS =================== -->
+    <section class="py-16 md:py-24 bg-primary-back relative" id="news">
+      <div class="max-w-6xl mx-auto px-4 md:px-0">
+        <NewsSection />
+      </div>
     </section>
 
     <!-- =================== COMPANY =================== -->

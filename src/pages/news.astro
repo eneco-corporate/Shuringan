@@ -1,32 +1,13 @@
 ---
-// src/pages/contact.astro
+// src/pages/news.astro
 import Layout from '../layouts/Layout.astro';
-import SectionTitle from '../components/SectionTitle.astro';
-
-const email = 'kimo206sw@me.com';
+import NewsSection from '../components/NewsSection.astro';
 ---
 
 <Layout title="NEWS | 株式会社シューリンガン">
-  <main class="bg-primary-back min-h-screen px-6 pt-24 pb-24 md:pt-48 font-tsukushi">
-    <section class="max-w-4xl mx-auto">
-      <SectionTitle title="お知らせ" subtitle="NEWS" />
-      <ul class="mt-10 border-t border-primary">
-        <li>
-          <a href="/news/yuzakura" class="block border-b border-current py-6 text-primary hover:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
-            <h2 class="text-xl">舞台『夕桜』プロデュース決定</h2>
-            <p class="mt-2 leading-relaxed">2027年9月3日（金）〜5日（日）<br />赤坂 草月ホール</p>
-          </a>
-        </li>
-        <li>
-          <a href="/news/furisode" class="block border-b border-current py-6 text-primary hover:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
-            <h2 class="text-xl">2027年 映画『振袖さん』製作決定</h2>
-            <p class="mt-2 leading-relaxed">総合プロデュース　喜本孝<br />製作　株式会社シューリンガン</p>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-
-    
+  <main class="bg-primary-back min-h-screen pt-24 pb-24 md:pt-40 font-tsukushi">
+    <div class="max-w-6xl mx-auto px-4 md:px-0">
+      <NewsSection />
+    </div>
   </main>
 </Layout>
