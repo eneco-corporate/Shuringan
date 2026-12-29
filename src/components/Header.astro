@@ -115,6 +115,23 @@ const { title } = Astro.props;
         const hamburgerIcon = document.getElementById('hamburger-icon');
         const closeIcon = document.getElementById('close-icon');
         const header = document.getElementById('header-nav');
+
+        // メニューを閉じる
+        const closeMenu = () => {
+          menu?.classList.add('hidden', '-translate-y-full');
+          hamburgerIcon?.classList.remove('hidden');
+          closeIcon?.classList.add('hidden');
+          menu?.querySelectorAll('.submenu').forEach(el => el.classList.add('hidden'));
+          menu?.querySelectorAll('.submenu-toggle svg').forEach(el => el.classList.remove('rotate-90'));
+        };
+
+        // メニュー内のリンクを押したら閉じる
+        menu?.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', closeMenu);
+        });
+
+        // 「戻る」「進む」でページが復元されたときも閉じる
+        window.addEventListener('pageshow', closeMenu);
     
         if (toggle && menu && hamburgerIcon && closeIcon && header) {
           toggle.addEventListener('click', () => {

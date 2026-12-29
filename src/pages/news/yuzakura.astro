@@ -6,48 +6,32 @@ const email = 'kimo206sw@me.com';
 ---
 
 <Layout title="舞台『夕桜』プロデュース決定 | 株式会社シューリンガン">
-  <main class="yuzakura min-h-screen px-6 pt-24 pb-24 md:pt-40 font-tsukushi">
+  <main class="yuzakura min-h-screen pt-20 pb-24 md:pt-28 font-tsukushi">
     <article>
-      <div class="sun">
-        <h1><span class="name">夕桜</span><span class="sr-only">　舞台 プロデュース決定</span></h1>
-      </div>
+      <h1>舞台『夕桜』プロデュース決定</h1>
 
-      <div>
-        <p class="lead" aria-hidden="true">舞台『夕桜』<br />プロデュース決定</p>
+      <p class="date">
+        2027年9月3日（金）〜5日（日）
+      </p>
 
-        <p class="date">
-          <span class="year"><span class="label">公演予定日時</span>2027年</span>
-          9月3日<small>（金）</small>〜5日<small>（日）</small>
-        </p>
+      <h2>公演場所</h2>
+      <p>赤坂 草月ホール<br />〒107-0052 東京都港区赤坂7丁目2−21</p>
 
-        <dl>
-          <div><dt>場所</dt><dd>赤坂 草月ホール</dd></div>
-          <div><dt></dt><dd>〒107-0052 東京都港区赤坂７丁目２−２１
-          <div><dt>お問い合わせ</dt><dd><a href={`mailto:${email}`}>{email}</a></dd></div>
-        </dl>
+      <h2>お問い合わせ</h2>
+      <p><a href={`mailto:${email}`}>{email}</a></p>
 
-        <a href="/news" class="back">お知らせ一覧へ戻る</a>
-      </div>
+      <p class="back"><a href="/news">お知らせ一覧へ戻る</a></p>
     </article>
   </main>
 </Layout>
 
 <style>
-  .yuzakura { --red: #b7282e; background: #fff; color: #2b1a1a; }
-  article { max-width: 920px; margin: auto; display: grid; gap: 3rem; justify-items: center; }
-  .sun { display: grid; place-items: center; width: min(78vw, 360px); aspect-ratio: 1; border-radius: 50%; background: var(--red); color: #fff; }
-  .name { display: block; writing-mode: vertical-rl; font-size: clamp(4rem, 18vw, 6rem); line-height: 1; letter-spacing: 0.15em; }
-  .lead { color: var(--red); font-size: 1.5rem; line-height: 1.8; letter-spacing: 0.08em; }
-  .date { margin: 2rem 0; padding: 1.25rem 0; border-block: 1px solid var(--red); font-size: clamp(1.6rem, 6.5vw, 2.25rem); line-height: 1.5; }
-  .date small { font-size: 0.5em; }
-  .year { display: block; font-size: 1rem; }
-  .label { display: block; color: var(--red); font-size: 0.875rem; }
-  dl div { margin-bottom: 1.25rem; }
-  dt { color: var(--red); font-size: 0.875rem; }
-  dd a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
-  .back { display: inline-block; margin-top: 2rem; color: var(--red); border: 1px solid var(--red); padding: 0.6rem 1.5rem; }
-  .back:hover { background: var(--red); color: #fff; }
-  @media (min-width: 768px) {
-    article { grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-  }
+  .yuzakura { --red: #b7282e; background: #fff; color: #2b1a1a; line-height: 2.1; }
+  article { max-width: 720px; margin: auto; padding: 3rem 1.5rem 0; }
+  h1 { color: var(--red); font-size: clamp(1.6rem, 6vw, 2.25rem); line-height: 1.6; }
+  .date { margin: 2.5rem 0; padding: 1.5rem 0; border-block: 1px solid var(--red); font-size: 1.15rem; }
+  h2 { color: var(--red); font-size: 1.25rem; margin: 3rem 0 1rem; }
+  p { margin-bottom: 1rem; }
+  a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+  .back { margin-top: 3rem; color: var(--red); }
 </style>
